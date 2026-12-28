@@ -1,4 +1,4 @@
-# Lucas Paulo
+# Lucas Paulo de Oliveira
 
 **Analista de Sistemas | Automação, RPA e IA aplicada a processos**  
 Python · FastAPI · Playwright · workers/filas · MCP/LLM · React/TypeScript · Uberlândia/MG
@@ -51,3 +51,4 @@ a processos, Desenvolvimento Python/Backend, Integrações ou Analista de Sistem
 ## Contato
 
 - GitHub: [github.com/L0iver](https://github.com/L0iver)
+- E-mail: [lucasloiver7@gmail.com](mailto:lucasloiver7@gmail.com)
