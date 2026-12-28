@@ -51,4 +51,5 @@ a processos, Desenvolvimento Python/Backend, Integrações ou Analista de Sistem
 ## Contato
 
 - GitHub: [github.com/L0iver](https://github.com/L0iver)
+- LinkedIn: [lucas-oliveira-96b7813a1](https://www.linkedin.com/in/lucas-oliveira-96b7813a1)
 - E-mail: [lucasloiver7@gmail.com](mailto:lucasloiver7@gmail.com)
